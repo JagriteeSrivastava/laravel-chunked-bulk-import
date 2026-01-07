@@ -1,4 +1,4 @@
-# Laravel Senior Developer Assessment - Task A
+#  Task A
 
 This repository contains the implementation for **Task A: Bulk Import + Chunked Drag-and-Drop Image Upload**.
 
@@ -35,7 +35,6 @@ This repository contains the implementation for **Task A: Bulk Import + Chunked 
 1. **Clone & Install**:
    ```bash
    composer install
-   npm install && npm run build
    ```
 2. **Environment**:
    ```bash
